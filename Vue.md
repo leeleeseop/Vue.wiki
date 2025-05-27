@@ -1,4 +1,4 @@
-# 1.Vue 처음시작
+# 1.Vue 처음시작(스케폴딩)
 
 
 ![](https://github.com/leeleeseop/Vue/blob/git/WiKi/img/Vue%EC%B2%98%EC%9D%8C%EC%8B%9C%EC%9E%91/Vue_%EC%B2%98%EC%9D%8C%EC%8B%9C%EC%9E%91_01.png)
