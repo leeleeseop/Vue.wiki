@@ -65,3 +65,25 @@ VUE에 v01를 생성
 
 버전 앞에 ^표시는 caret(캐럿)이라고 부르며 가장 앞에 있는 숫자의 버전 중 가능한 최신 버전을 표시
 
+# 3. Text Interpolation
+
+" Mustache " 콧수염 구문 이중 중괄호를 사용하는 텍스트 보간
+
+``` 
+{{속성명}} 
+
+<h1>페이지명:{{page}}</h1>
+```
+
+# 4. Directives(디렉티브)
+
+v-text : v-text는 HTML 태그를 들을 HTML로 해석하지 않고 텍스트로 처리해서 보여준다.
+
+```
+<p v-text="test></p>
+<!--아래와 같음-->
+<p>{{test}}</p>
+```
+
+v-html : v-text와 달리 HTML태그들을 텍스트로 처리하지 않고 HTML을 해석하는 기능 
+
